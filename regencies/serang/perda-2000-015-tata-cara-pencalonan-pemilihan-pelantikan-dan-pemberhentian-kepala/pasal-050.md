@@ -1,0 +1,6 @@
+# Pasal 50
+(1) Kepala Desa yang dituduh atau tersangkut dalam suatu tindak pidana dan sedang dalam proses peradilan dapat diberhentikan sementara berdasarkan Keputusan Bupati atas usulan BPD.
+(2) Selama Kepala Desa dikenakan pemberhentian sementara, tugas-tugas sehari-hari dilakukan oleh seorang Penjabat Kepala Desa yang ditetapkan oleh Bupati berdasarkan usulan BPD.
+(3) Penahanan terhadap Kepala Desa yang dituduh melakukan tindak pidana untuk kepentingan proses pemeriksaan penyidikan hanya dapat dilakukan atas ijin Bupati berdasarkan usulan dari BPD.
+(4) Atas usul dan saran BPD dengan berdasarkan Keputusan Pengadilan yang telah mempunyai kekuatan hukum yang pasti, Bupati mencabut Keputusan pemberhentian sementara Kepala Desa yang bersangkutan apabila yang bersangkutan dinyatakan tidak bersalah dan menunjukan sikap yang baik selama pemberhentian sementara atau diberhentiakan dalam hal yang bersangkutan dinyatakan bersalah.
+(5) Apabila berdasarkan Putusan Pengadilan tingkat pertama terbukti melakukan perbuatan yang dituduhkan, sedangkan Kepala Desa yang bersangkutan melakukan upaya banding, maka selambat-lambatnya 1 (satu) tahun sejak Putusan Pengadilan tingkat pertama sekalipun upaya banding dimaksud belum selesai BPD mengusulkan kepada Bupati agar Kepala Desa yang bersangkutan diberhentikan.

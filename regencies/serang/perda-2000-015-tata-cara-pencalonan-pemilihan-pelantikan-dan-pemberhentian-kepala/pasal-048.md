@@ -1,0 +1,3 @@
+# Pasal 48
+Pembekalan sebagaimana dimaksud dalam Pasal 47 harus dilakukan secara terprogram atau terpadu serta diarahkan untuk dapat meningkatkan kualitas Kepala Desa dalam penyelenggaraan Pemerintahan Desa sesuai dengan ketentuan dan kemajuan jaman.
+Pasal 49 ……

@@ -1,0 +1,3 @@
+# Pasal 53
+(1) Bagi Kepala Desa yang tidak dapat menjalankan tugas, wewenang dan kewajibannya karena sakit atau mengalami kecelakaan dalam menjalankan tugasnya sampai 6 (enam) bulan berturut-turut, maka pada bulan ke 6 (enam) terakhir BPD mengajukan permohonan pengujian kesehatan yang bersangkutan kepada Majlis Penguji Kesehatan Pegawai dan menunjuk seorang Perangkat Desa untuk menjalankan tugas dan wewenang serta kewajiban sebagai Kepala Desa.
+(2) Apabila …… (2) Apabila berdasarkan keterangan Majlis Penguji Kesehatan Pegawai, bahwa Kepala Desa dimaksud belum dapat melaksanakan tugas, wewenang dan kewajibannya sampai 6 (enam) bulan, maka BPD mengusulkan pemberhentian yang bersangkutan kepada Bupati dari jabatan sebagai Kepala Desa.
