@@ -1,0 +1,3 @@
+# Pasal 5
+Perseroan Terbatas (PT) “Serang Berkah Mandiri” dalam melakukan usahanya berdasarkan Demokrasi Ekonomi dengan prinsip kehati–hatian, dengan berpedoman azas itikad baik, azas kepantasan, dan azas kepatutan.
+Pasal 6 ……
