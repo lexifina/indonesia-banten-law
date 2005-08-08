@@ -1,0 +1,2 @@
+# Pasal 13
+Penyelamatan dan pelestarian arsip sebagaimana dimaksud Pasal 12 Peraturan Daerah ini, antara lain meliputi penyelamatan arsip-arsip yang berkaitan dengan perubahan sistem pemerintahan, pembentukan dan penghapusan kelembagaan, peristiwa-peristiwa lainnya yang bersifat perubahan mendasar dalam penyelenggaraan pemerintahan dan kebangsaan, yang bernilai sejarah bagi Pemerintah Daerah, Negara dan Bangsa.
