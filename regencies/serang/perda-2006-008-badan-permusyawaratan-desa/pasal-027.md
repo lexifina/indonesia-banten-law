@@ -1,0 +1,3 @@
+# Pasal 27
+Dengan berlakunya Peraturan Daerah ini, maka Peraturan Daerah Kabupaten Serang Nomor 24 Tahun 2000 tentang Badan Perwakilan Desa dinyatakan dicabut dan tidak berlaku.
+Pasal 28……...
