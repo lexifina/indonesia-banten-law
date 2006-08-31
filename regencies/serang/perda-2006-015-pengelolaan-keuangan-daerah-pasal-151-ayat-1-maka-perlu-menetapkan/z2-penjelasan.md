@@ -1,0 +1,8 @@
+# Penjelasan
+PENJELASAN PERATURAN DAERAH KABUPATEN SERANG NOMOR 15 TAHUN 2006 TENTANG POKOK-POKOK PENGELOLAAN KEUANGAN DAERAH KABUPATEN SERANG
+I. U M U M
+Undang-undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah dan Undang-undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah, mengamanatkan bahwa Pemerintah Pusat dengan Daerah merupakan satu kesatuan yang tak dapat dipisahkan dalam upaya penyelenggaraan pemerintahan dan pelayanan masyarakat. Misi utama dari kedua Undang-undang tersebut bukan hanya pada keinginan untuk melimpahkan kewenangan dan pembiayaan dari Pemerintah Pusat ke Pemerintah Daerah, tetapi yang lebih terpenting adalah keinginan untuk meningkatkan efisiensi dan efektifitas Pengelolaan Keuangan Daerah dalam rangka peningkatan kesejahteraan dan pelayanan kepada masyarakat.
+Dlam rangka meningkatkan akselerasi dan kualitas penyelenggara Pemerintah Daerah yang bersih dan bertanggung jawab, serta untuk menunjang pembangunan di Daerah perlu menyelenggarakan Pengelolaan Keuangan Daerah yang transparan dan bertanggung jawab sebagaimana diamanatkan dalam Peraturan Pemerintah Nomor 58 tahun 2005 tentang Pengelolaan Keuangan Daerah Pasal 151 ayat (1).
+Pokok-pokok Pengelolaan Keuangan Daerah sebelumnya telah diatur dalam Peraturan Daerah Kabupaten Serang Nomor 16 Tahun 2002, namun sejalan dengan perkembangan keadan dan semangat peraturan perundang-undangan yang baru, Peraturan Daerah tersebut perlu diganti sesuai dengan kaidah-kaidah Pengelolaan Keuangan Daerah yang telah ditetapkan.
+II. PASAL DEMI PASAL
+Pasal 1 s.d 281 Cukup jelas
