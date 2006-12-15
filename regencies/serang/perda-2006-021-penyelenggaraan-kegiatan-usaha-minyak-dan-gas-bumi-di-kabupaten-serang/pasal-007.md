@@ -1,0 +1,2 @@
+# Pasal 7
+(1) Ijin penyelenggaraan kegiatan usaha minyak dan gas bumi berlaku sepanjang usaha tersebut masih beroperasi, dengan ketentuan setiap 5 (lima) tahun sekali diadakan pendaftaran ulang (2) Pendaftaran ulang sebagaimana dimaksud ayat (1) dilakukan dengan tujuan untuk mengkaji ulang terhadap ijin yang diberikan, apakah masih layak atau tidak (3) Perpanjangan ijin sebagaimana dimaksud ayat (2) dapat diberikan dengan melampirkan syarat sebagaimana dimaksud Pasal 6 disertai laporan tertulis tentang perkembangan usaha minyak dan gas bumi sebagai bahan evaluasi.

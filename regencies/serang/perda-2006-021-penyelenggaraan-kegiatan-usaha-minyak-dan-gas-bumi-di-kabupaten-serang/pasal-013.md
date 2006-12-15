@@ -1,0 +1,2 @@
+# Pasal 13
+(1) Badan usaha yang akan menggunakan Wilayah Kuasa pertambangan atau Wilayah Kerja kontraktor untuk kegiatan lain diluar kegiatan minyak dan gas bumi, harus dengan persetujuan Bupati (2) Perusahaan jasa penunjang (terkecuali yang bergerak di bidang fabrikasi, konstruksi, manufaktur, konsultasi dan teknologi tinggi), yang akan melaksanakan kegiatan pada badan usaha atau bentuk usaha tetap yang melaksanakan kegiatan eksplorasi dan eksploitasi minyak dan gas bumi, harus mendapatkan persetujuan Surat Keterangan terdaftar dari Bupati.
