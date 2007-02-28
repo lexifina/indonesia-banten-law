@@ -1,0 +1,3 @@
+# Pasal 11
+Retribusi terutang terjadi pada saat ditetapkan SKRD atau dokumen lain yang dipersamakan
+Pasal 12 ............
