@@ -1,0 +1,2 @@
+# Pasal 6
+(1) Dipinggir jalanan umum dan tempat-tempat keramaian umum lainnya ditempatkan kotak-kotak sampah guna menampung sampah-sampah kecil dari orang-orang yang berlalu ditempat itu (2) Kotak sampah sebagaimana dimaksud ayat (1) disediakan oleh Pemerintah Daerah (3) Bentuk, ukuran serta letak penempatan kotak-kotak sampah sebagaimana tersebut pada ayat (1) akan diatur lebih lanjut dengan Peraturan Bupati.
