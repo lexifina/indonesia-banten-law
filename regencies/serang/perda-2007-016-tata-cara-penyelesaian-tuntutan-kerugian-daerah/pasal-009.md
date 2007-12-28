@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Apabila seorang Bendahara meninggal dunia, melarikan diri atau berada di bawah pengampuan dan lalai membuat perhitungan setelah ditegur 3 (tiga) kali berturut-turut belum menyampaikan perhitungan, maka pada kesempatan pertama atasan langsung atas nama Bupati melakukan tindakan pengamanan untuk menjamin kepentingan Daerah dengan cara :
+a. Buku Kas dan semua Buku Bendahara diberi garis penutup; dan b. Semua uang, surat dan barang berharga, surat-surat bukti maupun buku-buku disimpan/dimasukkan dalam lemari besi dan disegel.
+(2) Tindakan-tindakan sebagaimana dimaksud ayat (1) dituangkan dalam Berita Acara Penyegelan dan disaksikan oleh ahli waris bagi yang meninggal dunia dan keluarga terdekat bagi yang melarikan diri atau pengampu (kurator) dalam hal Bendahara berada dibawah pengampuan serta pejabat Pemerintah Daerah setempat.
