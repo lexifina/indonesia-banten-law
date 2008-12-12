@@ -1,0 +1,5 @@
+# Pasal 44
+(1) Setiap anak usia sekolah dan remaja berhak atas informasi dan edukasi serta layanan kesehatan termasuk kesehatan reproduksi remaja dengan memperhatikan masalah dan kebutuhan agar terbebas dari berbagai gangguan kesehatan dan penyakit yang dapat menghambat perkembangan potensi anak.
+(2) Setiap anak usia sekolah dan remaja berhak mendapatkan pendidikan kesehatan melalui sekolah maupun luar sekolah untuk meningkatkan kemampuan hidup anak dalam lingkungan hidup yang sehat sehingga dapat belajar, tumbuh dan berkembang secara harmonis dan optimal menjadi sumber daya manusia yang berkualitas.
+(3) Upaya pembinaan kesehatan usia sekolah dan remaja sebagaimana dimaksud pada ayat (1) harus ditujukan untuk menyiapkan anak menjadi orang dewasa yang sehat, cerdas dan produktif baik sosial maupun ekonomi.
+(4) Upaya pembinaan kesehatan anak usia sekolah dan remaja sebagaimana dimaksud pada ayat (1) dilakukan oleh Pemerintah daerah, swasta, dan masyarakat yang dilaksanakan sesuai dengan pertimbangan moral, nilai-nilai agama dan berdasarkan ketentuan peraturan perundang-undangan.
