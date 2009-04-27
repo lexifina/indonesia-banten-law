@@ -1,0 +1,3 @@
+# Pasal 58
+Setiap pekerja/buruh berhak mendapat pembinaan norma perlindungan keselamatan dan kesehatan kerja, kesusilaan, pemeliharaan moril kerja, serta perlakuan yang sesuai dengan martabat manusia dan moral agama.
+Pasal 59........................
