@@ -1,0 +1,4 @@
+# Pasal 52
+(1) Putusan hakim yang menjatuhkan hukuman terhadap seorang bendahara yang telah mempunyai kekuatan hukum tetap, dapat dijadikan bukti tentang perbuatan melawan hukum baik sengaja maupun lalai dalam proses tuntutan penggantian Kerugian Daerah.
+(2) Dalam hal nilai penggantian Kerugian Daerah berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap berbeda dengan nilai Kerugian Daerah dalam surat keputusan pembebanan, maka Kerugian Daerah wajib dikembalikan sebesar nilai yang tercantum dalam surat keputusan pembebanan.
+(3) Apabila sudah dilakukan eksekusi atas putusan pengadilan untuk penggantian Kerugian Daerah dengan cara disetorkan ke kas daerah, pelaksanaan surat keputusan pembebanan diperhitungkan sesuai dengan nilai penggantian yang sudah disetorkan ke kas daerah.
