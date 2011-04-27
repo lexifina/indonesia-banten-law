@@ -1,0 +1,2 @@
+# Pasal 63
+Pada saat Peraturan Daerah ini berlaku, maka pasal-pasal yang memuat ketentuan Pengelolaan Air Tanah yang diatur dalam Peraturan Daerah Kabupaten Serang Nomor 18 Tahun 2001 tentang Ijin Pengelolaan Sumber Daya Air (Lembaran Daerah kabupaten Serang Tahun 2001 Nomor 522 Seri C) dan Peraturan Darah Kabupaten Serang Nomor 2 Tahun 2004 tentang Retribusi Pemberian Ijin Pengelolaan Sumber Daya Air (Lembaran Daerah Kabupaten Serang Tahun 2004 Nomor 666 Seri B), dicabut dan dinyatakan tidak berlaku.
