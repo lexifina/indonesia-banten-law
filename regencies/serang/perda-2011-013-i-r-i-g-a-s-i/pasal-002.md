@@ -1,0 +1,3 @@
+# Pasal 2
+Penyelenggaraan Irigasi berdasarkan asas keadilan, keseimbangan sosial, ekonomi, teknis, efisiensi, efektivitas, berkelanjutan, kemandirian, transparansi dan akuntabilitas publik.
+Pasal 3 .............
