@@ -1,0 +1,3 @@
+# Pasal 18
+Pinjaman dari lembaga keuangan atau pemerintah daerah sebagaimana dimaksud dalam Pasal 17 ayat (4) dilaksanakan oleh direksi BUMDes atas rekomendasi komisaris setelah mendapat persetujuan BPD.
+Pasal 19 .........
