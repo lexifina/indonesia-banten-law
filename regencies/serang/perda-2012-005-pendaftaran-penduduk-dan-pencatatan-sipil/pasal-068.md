@@ -1,0 +1,3 @@
+# Pasal 68
+Pada saat Peraturan Daerah ini mulai berlaku, Peraturan Daerah Kabupaten Serang Nomor 2 Tahun 2007 tentang Pendaftaran Penduduk dan Pencatatan Sipil (Lembaran Daerah Kabupaten Serang Tahun 2007 Nomor 751), dicabut dan dinyatakan tidak berlaku.
+Pasal 69................

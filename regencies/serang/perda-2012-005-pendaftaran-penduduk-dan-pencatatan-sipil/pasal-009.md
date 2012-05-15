@@ -1,0 +1,3 @@
+# Pasal 9
+Dalam melaksanakan kewenangan sebagaimana dimaksud dalam Pasal 4 huruf f, Bupati memberikan penugasan kepada Camat, Kepala Desa untuk menyelenggarakan sebagian urusan administrasi kependudukan dan pencatatan sipil berdasarkan tugas pembantuan disertai pembiayaan, sarana, dan prasarana serta sumber daya manusia berdasarkan Peraturan Bupati.
+Pasal 10 ................
