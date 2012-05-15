@@ -1,0 +1,3 @@
+# Pasal 3
+Urusan pemerintahan yang sudah ada berdasarkan hak asal-usul Desa sebagaimana dimaksud dalam Pasal 2 huruf a, adalah hak untuk mengatur dan mengurus kepentingan masyarakat setempat sesuai dengan asal-usul dan adat-istiadat yang berlaku, dan tidak bertentangan dengan peraturan perundang-undangan yang berlaku.
+Pasal 4........
