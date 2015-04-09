@@ -1,0 +1,3 @@
+# Pasal 64
+(1) Kepala Desa yang diberhentikan sementara sebagaimana dimaksud dalam Pasal 62 dan Pasal 63, setelah melalui proses peradilan ternyata terbukti tidak bersalah berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap, paling lama 30 (tiga puluh) hari sejak ditetapkan putusan pengadilan, Bupati harus merehabilitasi dan/atau mengaktifkan kembali Kepala Desa yang bersangkutan sampai dengan akhir masa jabatan.
+(2) Apabila Kepala Desa yang diberhentikan sementara sebagaimana dimaksud pada ayat (1) telah berakhir masa jabatannya Bupati hanya merehabilitasi Kepala Desa yang bersangkutan.

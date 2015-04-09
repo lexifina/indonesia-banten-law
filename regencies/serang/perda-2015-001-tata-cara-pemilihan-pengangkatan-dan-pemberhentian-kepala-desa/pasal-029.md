@@ -1,0 +1,6 @@
+# Pasal 29
+(1) Kampanye merupakan kesempatan bagi para calon Kepala Desa yang berhak dipilih untuk menyampaikan program kerja yang akan dilaksanakan apabila yang bersangkutan berhasil dipilih menjadi Kepala Desa sesuai dengan kondisi budaya masyarakat desa.
+(2) Waktu pelaksanaan kampanye sebagaimana dimaksud pada ayat (1) ditetapkan oleh Panitia Pemilihan Desa dalam jangka waktu 3 (tiga) hari sebelum dimulainya masa tenang. dan berbagai ketentuan lainnya untuk mengatur supaya pelaksanaan kampanye berjalan tanpa mengganggu ketentraman dan ketertiban masyarakat.
+(3) Kampanye sebagaimana dimaksud pada ayat (1) dilakukan dengan prinsip jujur, terbuka, dialogis serta bertanggung jawab.
+(4) Waktu pelaksanaan kampanye para calon Kepala Desa sebagaimana dimaksud pada ayat (2) diarahkan pada hal-hal yang bersifat positif dan menunjang kelancaran penyelenggaraan pemerintahan desa dan pelaksanaan pembangunan serta keamanan dan ketertiban masyarakat.
+(5) Kampanye para calon Kepala Desa yang berhak dipilih sebagaimana dimaksud pada ayat (1), tidak diperkenankan diadakan secara berlebihan dalam bentuk pembagian barang, uang dan fasilitas lainnya serta tidak dibenarkan mengadakan pawai sehingga mengganggu ketentraman dan ketertiban masyarakat.
