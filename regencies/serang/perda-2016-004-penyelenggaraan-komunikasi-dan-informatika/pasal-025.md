@@ -1,0 +1,15 @@
+# Pasal 25
+(1) Pengembangan kapasitas sumber daya manusia Pemerintah Daerah dan Peningkatan e-literacy masyarakat sebagaimana dimaksud dalam Pasal 15 ayat (2) huruf i, merupakan faktor yang turut menentukan kunci keberhasilan Sumber Daya Manusia baik sebagai pengembang, pengelola maupun pengguna E-Government dalam pelaksanakan dan pengembangan E-Government.
+(2) Upaya peningkatan kapasitas sumber daya manusia sebagaimana dimaksud pada ayat (1), yang dilakukan oleh Pemerintah Daerah dapat melalui jalur pendidikan formal dan non formal, maupun pengembangan standar kompetensi yang dibutuhkan dalam pengembangan dan implementasi E-Government .
+(3) Upaya pengembangan sumber daya manusia yang perlu dilakukan oleh Pemerintah Daerah sebagaimana dimaksud pada ayat (2) untuk mendukung E-Government, sebagai berikut :
+a. meningkatkan kesadaran dan pemahaman tentang pentingnya informasi serta pendayagunaan teknologi informasi dan komunikasi (e-literacy), baik lingkungan Pemerintah Kabupaten Serang maupun di kalangan masyarakat dalam rangka mengembangkan budaya informasi ke arah terwujudnya masyarakat informasi (information society);
+b. pemanfaatan sumberdaya pendidikan dan pelatihan termasuk perangkat teknologi informasi dan komunikasi secara sinergis, baik yang dimiliki oleh lembaga pemerintah maupun non pemerintah/masyarakat;
+c. pengembangan pedoman penyelenggaraan pendidikan dan pelatihan bagi lembaga pemerintah agar hasil pendidikan dan pelatihan tersebut sesuai dengan kebutuhan pengembangan dan pelaksanaan E - Government .
+d. penyelenggaraan pendidikan dan pelatihan teknologi informasi dan komunikasi bagi aparat pelaksana yang menangani kegiatan bidang informasi dan komunikasi dan aparat yang bertugas dalam memberikan pelayanan publik, maupun pimpinan unit/lembaga, serta fasilitasi pendidikan dan pelatihan bagi calon pendidik dan pelatih maupun tenaga potensial di bidang teknologi informasi dan komunikasi yang diharapkan dapat mentransfer pengetahuan/keterampilan yang dimiliki kepada masyarakat di lingkungannya;
+e. peningkatan kapasitas penyelenggaraan pendidikan dan pelatihan jarak jauh (distance learning) dengan memanfaatkan teknologi informasi dan komunikasi secara optimal untuk pemerataan atau mengurangi kesenjangan sumber daya manusia di bidang teknologi informasi dan komunikasi antar daerah;
+f. perubahan pola pikir, sikap dan budaya kerja aparat pemerintah yang mendukung pelaksanaan E-Government melalui sosialisasi/penjelasan mengenai konsep dan program E-Government , serta contoh keberhasilan ( best practice) pelaksanaan E-Government .
+g. peningkatan ……….
+g. peningkatan motivasi melalui pemberian penghargaan/apresiasi kepada seluruh sumber daya manusia bidang informasi dan komunikasi di pemerintah pusat dan daerah serta masyarakat yang secara aktif mengembangkan inovasi menjadi karya yang bermanfaat bagi pengembangan dan pelaksanaan E-Government ;
+h. pendidikan dan pelatihan dilakukan secara Intensif dan berkesinambungan.
+Paragraf 11
+Penyediaan dan Pengembangan Aplikasi
