@@ -1,0 +1,3 @@
+# Pasal 4
+LPPL Radio Serang Gawe FM bertujuan untuk menyajikan program siaran yang mendorong terwujudnya sikap mental masyarakat yang beriman dan bertaqwa, cerdas, memperkokoh integrasi nasional dalam rangka membangun masyarakat mandiri, demokratis, adil dan sejahtera serta menjaga citra positif bangsa.
+Pasal 5 …
