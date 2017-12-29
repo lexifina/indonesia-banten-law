@@ -1,0 +1,3 @@
+# Pasal 53
+Peraturan Daerah ini mulai berlaku pada tanggal diundangkan.
+Agar setiap …
