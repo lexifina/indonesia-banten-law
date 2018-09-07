@@ -1,0 +1,2 @@
+# Pasal 46
+Dengan berlakunya Peraturan Daerah ini, maka Peraturan Daerah Nomor 8 Tahun 1987 tentang Kebersihan, Keindahan dan Ketertiban (K3) di Kabupaten Serang dan Peraturan Daerah Tingkat II Kabupaten Serang Nomor 21 Tahun 1997 tentang Perubahan Kedua Atas Peraturan Daerah Nomor 8 Tahun 1987 tentang Kebersihan, Keindahan dan Ketertiban (K3) di Kabupaten Serang dicabut dan dinyatakan tidak berlaku.

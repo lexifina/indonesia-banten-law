@@ -1,0 +1,3 @@
+# Pasal 30
+Pemerintah Daerah menutup tempat-tempat yang dipergunakan untuk melakukan perbuatan asusila dan/atau kegiatan yang mengarah pada perbuatan asusila.
+Pasal 31 …

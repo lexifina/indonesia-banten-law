@@ -1,0 +1,3 @@
+# Pasal 18
+Pemerintah Daerah melindungi setiap orang dari gangguan ketertiban lingkungan, baik yang datang dari luar maupun dalam.
+Pasal 19 …
