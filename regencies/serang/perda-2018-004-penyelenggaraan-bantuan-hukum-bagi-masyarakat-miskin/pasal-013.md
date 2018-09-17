@@ -1,0 +1,3 @@
+# Pasal 13
+Pemberi Bantuan Hukum melaksanakan Bantuan Hukum Litigasi dan Non Litigasi sesuai dengan ketentuan yang diatur dalam perjanjian pelaksanaan Bantuan Hukum dan ketentuan peraturan perundang-undangan.
+Pasal 14…
