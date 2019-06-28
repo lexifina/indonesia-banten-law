@@ -1,0 +1,8 @@
+# Pasal 60
+(1) Organisasi persampahan berhak mengajukan gugatan untuk kepentingan pengelolaan sampah yang aman bagi kesehatan masyarakat dan lingkungan.
+(2) Hak mengajukan gugatan sebagaimana dimaksud pada ayat (1) terbatas pada tuntutan untuk melakukan tindakan tertentu, kecuali biaya atau pengeluaran riil.
+(3) Organisasi persampahan yang berhak mengajukan gugatan sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan:
+a. mempunyai anggaran dasar di bidang pengelolaan sampah;
+b. berbentuk badan hukum; dan c. telah melakukan kegiatan nyata paling sedikit 1 (satu) tahun sesuai dengan anggaran dasarnya.
+BAB XIV
+PENGAWASAN DAN PENGENDALIAN

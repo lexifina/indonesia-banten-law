@@ -1,0 +1,8 @@
+# Pasal 42
+(1) Pemerintah Daerah dapat memberikan insentif kepada lembaga dan badan usaha yang melakukan:
+a. inovasi terbaik dalam pengelolaan sampah;
+b. pelaporan atas pelanggaran terhadap larangan;
+c. pengurangan timbulan sampah; dan/atau d. tertib penanganan sampah.
+(2) Pemerintah Daerah dapat memberikan insentif kepada perseorangan yang melakukan:
+a. inovasi terbaik dalam pengelolaan sampah;
+b. pengurangan timbulan sampah; dan/atau c. pelaporan atas pelanggaran terhadap larangan.
