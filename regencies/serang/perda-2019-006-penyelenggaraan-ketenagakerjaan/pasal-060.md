@@ -1,0 +1,2 @@
+# Pasal 60
+Apabila penetapan besaran nilai tunjangan hari raya keagamaan berdasarkan perjanjian kerja, peraturan Perusahaan, PKB, atau kebiasaan yang telah dilakukan lebih besar dari nilai tunjangan hari raya keagamaan sebagaimana dimaksud dalam Pasal 58 ayat (1), tunjangan hari raya keagamaan yang dibayarkan kepada Pekerja/buruh sesuai dengan perjanjian kerja, peraturan perusahaan, PKB atau kebiasaan yang telah dilakukan.
