@@ -1,0 +1,3 @@
+# Pasal 99
+Pada saat Peraturan Daerah ini berlaku, Peraturan Daerah Kabupaten Serang Nomor 7 Tahun 2010 tentang Perusahaan Daerah Air Minum Tirta Al Bantani Kabupaten Serang (Lembaran Daerah Kabupaten Serang Tahun 2010 Nomor 800), sebagaimana telah diubah dengan Peraturan Daerah Nomor 5 tahun 2015 tentang Perubahan Atas Peraturan Daerah Kabupaten Serang Nomor 7 Tahun 2010 tentang Perusahaan Daerah Air Minum (PDAM) Tirta Al Bantani Kabupaten Serang (Lembaran Daerah Kabupaten Serang Tahun 2015 Nomor 05, Tambahan Lembaran Daerah Kabupaten Serang Nomor 29), dicabut dan dinyatakan tidak berlaku.
+Pasal 100 …
