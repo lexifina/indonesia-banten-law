@@ -1,0 +1,3 @@
+# Pasal 40
+Pendapatan bagi hasil sebagaimana dimaksud dalam Pasal 33 ayat (3) huruf a merupakan dana yang bersumber dari Pendapatan Daerah yang dialokasikan kepada Daerah lain berdasarkan angka persentase tertentu sesuai dengan ketentuan peraturan perundang-undangan.
+Pasal 41 …

@@ -1,0 +1,2 @@
+# Pasal 84
+Dalam hal Bupati dan DPRD tidak menyepakati bersama rancangan KUA dan rancangan PPAS sebagaimana dimaksud dalam Pasal 82 ayat (1), paling lama 6 (enam) minggu sejak rancangan KUA dan rancangan PPAS disampaikan kepada DPRD, Bupati menyampaikan Rancangan Perda tentang APBD kepada DPRD berdasarkan RKPD, rancangan KUA, dan rancangan PPAS yang disusun Bupati, untuk dibahas dan disetujui bersama antara Bupati dengan DPRD sesuai dengan ketentuan peraturan perundang-undangan.

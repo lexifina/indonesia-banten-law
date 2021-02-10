@@ -1,0 +1,5 @@
+# Pasal 59
+(1) Belanja bantuan sosial sebagaimana dimaksud dalam Pasal 52 ayat (1) huruf f digunakan untuk menganggarkan pemberian bantuan berupa uang dan/ atau barang kepada individu, keluarga, kelompok dan/atau masyarakat yang sifatnya tidak secara terus menerus dan selektif yang bertujuan untuk melindungi dari kemungkinan terjadinya resiko sosial, kecuali dalam keadaan tertentu dapat berkelanjutan.
+(2) Keadaan tertentu dapat berkelanjutan sebagaimana dimaksud pada ayat (1) diartikan bahwa bantuan sosial dapat diberikan setiap tahun anggaran sampai penerima bantuan telah lepas dari resiko sosial.
+(3) Belanja bantuan sosial sebagaimana dimaksud pada ayat (1) dianggarkan dalam APBD sesuai dengan kemampuan Keuangan Daerah setelah memprioritaskan pemenuhan belanja Urusan Pemerintahan Wajib dan Urusan Pemerintahan Pilihan, kecuali ditentukan lain sesuai dengan ketentuan peraturan perundang-undangan.
+(4) Ketentuan lebih lanjut mengenai tata cara pemberian dan pertanggungjawaban bantuan sosial diatur dalam Peraturan Bupati.

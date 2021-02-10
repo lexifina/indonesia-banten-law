@@ -1,0 +1,3 @@
+# Pasal 194
+Pembinaan Keuangan BLUD dilakukan oleh PPKD dan pembinaan teknis BLUD dilakukan oleh kepala SKPD yang bertanggungjawab atas Urusan Pemerintahan yang bersangkutan.
+Pasal 195 ...

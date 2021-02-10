@@ -1,0 +1,2 @@
+# Pasal 43
+Hibah sebagaimana dimaksud dalam Pasal 42 huruf a merupakan bantuan berupa uang, barang, dan/atau jasa yang berasal dari Pemerintah Pusat, Pemerintah Daerah lain, masyarakat, dan badan usaha dalam negeri atau luar negeri yang tidak mengikat untuk menunjang peningkatan penyelenggaraan Urusan Pemerintahan yang menjadi kewenangan daerah sesuai dengan ketentuan peraturan perundang-undangan.
