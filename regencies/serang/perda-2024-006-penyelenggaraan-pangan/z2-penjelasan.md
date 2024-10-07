@@ -1,0 +1,115 @@
+# Penjelasan
+PENJELASAN ATAS PERATURAN DAERAH KABUPATEN SERANG NOMOR 6 TAHUN 2024 TENTANG PENYELENGGARAAN PANGAN
+I. Umum Penyelenggaraan ketahanan pangan bertujuan untuk memenuhi kebutuhan dasar manusia yang memberikan manfaat secara adil dan merata berdasarkan kemandirian dan tidak bertentangan dengan keyakinan masyarakat, sehingga terbentuk manusia yang berkualitas, mandiri, dan sejahtera melalui perwujudan ketersediaan pangan yang cukup, aman, bermutu, bergizi, dan beragam serta tersebar merata. Ini menjadi urgensi terbentuknya peraturan yang memfasilitasi solusi atas permasalahan penyelenggaraan ketahanan pangan daerah Kabupaten Serang. Penyelenggaraan ketahanan pangan di Kabupaten Serang secara terencana dan terintegrasi merupakan keniscayaan karena potensi kerawanan pangan yang terjadi ditinjau dari aspek geografis, aspek ekonomi dan instrumen ketahanan terbaru di Kabupaten Serang.
+Kabupaten Serang secara geografis memiliki topografi yang beragam mulai dari dataran rendah, perbukitan, pegunungan dan pesisir lautan yang disertai curah hujan yang sering/tinggi. Kabupaten Serang memiliki ancaman bencana beragam dari kekeringan, banjir sampai dengan bencana tsunami karena bersebelahan dengan Selat Sunda. Ancaman bencana alam tersebut tidak hanya berdampak kepada potensi kerusakan infrastruktur dan perekonomian tetapi juga kerawanan pangan transien.
+Bencana alam adalah salah satu ancaman kerawanan pangan. Diketahui, Indeks Risiko Bencana (IRBI) secara nasional untuk Kabupaten Serang memiliki risiko bencana banyak ancaman yang mencapai skor 203,20 (kurun waktu tahun 2015-2020) dengan kategori tinggi terperingkat 21 tertinggi secara nasional dengan nilai tertinggi risiko bencana di Provinsi Banten tahun 2020. Sehingga diperlukan adanya regulasi yang dapat menjawab permasalahan ketahanan pangan di Kabupaten Serang.
+II. Pasal demi Pasal
+Pasal 1
+Cukup jelas Pasal . . .
+Pasal 2
+Cukup jelas
+Pasal 3
+Cukup jelas
+Pasal 4
+Cukup jelas
+Pasal 5
+Cukup jelas
+Pasal 6
+Cukup jelas
+Pasal 7
+Cukup jelas
+Pasal 8
+Cukup jelas
+Pasal 9
+Cukup jelas
+Pasal 10
+Cukup jelas
+Pasal 11
+Cukup jelas
+Pasal 12
+Cukup jelas
+Pasal 13
+Cukup jelas
+Pasal 14
+Cukup jelas
+Pasal 15
+Cukup jelas
+Pasal 16
+Cukup jelas
+Pasal 17
+Cukup jelas Pasal 18 . . .
+Pasal 18
+Cukup jelas
+Pasal 19
+Cukup jelas
+Pasal 20
+Cukup jelas
+Pasal 21
+Cukup jelas
+Pasal 22
+Cukup jelas
+Pasal 23
+Cukup jelas
+Pasal 24
+Cukup jelas
+Pasal 25
+Cukup jelas
+Pasal 26
+Cukup jelas
+Pasal 27
+Cukup jelas
+Pasal 28
+Cukup jelas
+Pasal 29
+Cukup jelas
+Pasal 30
+Cukup jelas
+Pasal 31
+Cukup jelas
+Pasal 32
+Cukup jelas
+Pasal 33
+Cukup jelas Pasal 34 . . .
+Pasal 34
+Cukup jelas
+Pasal 35
+Cukup jelas
+Pasal 36
+Cukup jelas
+Pasal 37
+Cukup jelas
+Pasal 38
+Cukup jelas
+Pasal 39
+Cukup jelas
+Pasal 40
+Cukup jelas
+Pasal 41
+Cukup jelas
+Pasal 42
+Cukup jelas
+Pasal 43
+Cukup jelas
+Pasal 44
+Cukup jelas
+Pasal 45
+Cukup jelas
+Pasal 46
+Cukup jelas
+Pasal 47
+Cukup jelas
+Pasal 48
+Cukup jelas
+Pasal 49
+Cukup jelas Pasal 50 . . .
+Pasal 50
+Cukup jelas
+Pasal 51
+Cukup jelas
+Pasal 52
+Cukup jelas
+Pasal 53
+Cukup jelas
+Pasal 54
+Cukup jelas
+TAMBAHAN LEMBARAN DAERAH KABUPATEN SERANG NOMOR 122
