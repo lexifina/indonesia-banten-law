@@ -1,0 +1,18 @@
+{
+ "country": "ID-BT",
+ "name": "Banten (Indonesia)",
+ "tz": "Asia/Jakarta",
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Banten",
+ "history": "as-enacted",
+ "units": [
+  {
+   "id": "serang",
+   "folder": "regencies/serang",
+   "name": "Kabupaten Serang",
+   "code": "ID-BT-SERANG",
+   "source": "jdih.serangkab.go.id",
+   "official_code": "36.04"
+  }
+ ]
+}

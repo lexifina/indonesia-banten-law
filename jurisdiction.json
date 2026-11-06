@@ -1,0 +1,8 @@
+{
+  "path": "id-bt",
+  "code": "ID-BT",
+  "name": "Banten (Indonesia)",
+  "level": "province",
+  "repo": "https://github.com/lexifina/indonesia-banten-law",
+  "build": "built: Peraturan Daerah (Perda) of the kabupaten and kota of Provinsi Banten, as enacted, Indonesian text, each unit from its own JDIH website (regencies/<unit>, cities/<unit>)"
+}
